@@ -7,11 +7,11 @@
  "kurs": "wib6b",
  "seiten": {
   "kursseite": {
-   "kennung": "7c58edd630160ab2"
+   "kennung": "375b8a646f786d0b"
   },
   "s01/probe-2026-11-24": {
    "datum": "2026-11-24",
-   "kennung": "2d63fe002e9eab47"
+   "kennung": "5c2e43615b08a0d1"
   },
   "s01/ue01": {
    "datum": "2026-09-22",
@@ -44,6 +44,10 @@
   "s01/ue08": {
    "datum": "2026-11-17",
    "kennung": "e6ec0a4cbb2ed864"
+  },
+  "s02/ue01": {
+   "datum": "2026-12-01",
+   "kennung": "b5df3adc1ee9e0b0"
   }
  },
  "welt_kurs": "WiB6b"
