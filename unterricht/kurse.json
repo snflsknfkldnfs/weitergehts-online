@@ -189,6 +189,10 @@
       "titel": "Fälle: Arbeit",
       "art": "werkzeug", "fach": "wib", "jahrgang": 6,
       "kurse": ["wib6b"], "thema": "Arbeit", "datum": "2026-11-17" },
+    { "id": "begleiten-wo-bleibt-mein-geld", "pfad": "begleiten/wo-bleibt-mein-geld/",
+      "titel": "Wo bleibt mein Geld?: Stationen",
+      "art": "werkzeug", "fach": "wib", "jahrgang": 6,
+      "kurse": ["wib6b"], "thema": "Mein Geld", "datum": "2026-12-01" },
 
     { "id": "tool-inf-datenspuren", "pfad": "datenspuren/",
       "titel": "Datenspuren — Fälle: Wer steckt hinter der Nummer?",

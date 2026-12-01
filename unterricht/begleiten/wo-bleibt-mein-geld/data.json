@@ -1,0 +1,147 @@
+{
+ "titel": "Wo bleibt mein Geld?",
+ "leitfrage": "Wofür geht das Taschengeld weg, und wie viel bleibt in der Woche?",
+ "speicher": "ue01-2026-12-01-wo-bleibt-mein-geld-2026",
+ "auftrag": "",
+ "ki_hilfe": false,
+ "reiter": true,
+ "reiter_wort": "Bereich",
+ "nachweis": "Texte: Darstellung der Lehrkraft nach den Quellen, die in den Karten genannt sind.",
+ "schritte": [
+  {
+   "id": "b1",
+   "reiter": "1 Mias Konto ordnen",
+   "titel": "Mias Konto ordnen",
+   "typ": "lesen",
+   "fragen": [],
+   "materialien": [
+    {
+     "kennung": "M1",
+     "kopf": "Mias Konto",
+     "wer": "",
+     "wann": "",
+     "absaetze": [],
+     "glossar": {}
+    }
+   ],
+   "auftrag": "Das ist der Chat von Mia und Lena: Lena: Kommst du nach der Schule mit zum Bäcker? · Mia: Klar, ich hol mir eine Brezel für 1,50 €. · Lena: Hast du die Mathe-Hausaufgabe schon? · Mia: Ja, die war leicht. · Mia: Ich hab heute mein Taschengeld bekommen: 30 € für den Monat! · Lena: Cool! Ich muss gleich noch Flöte üben. · Mia: Ich kaufe mir noch Süßigkeiten für 2,00 €. · Mia: Und Sticker für 3,00 €, die neuen sind da! · Mia: Mein Comicheft-Abo kostet jeden Monat 6,00 €, die gehen wieder ab. · Lena: Morgen ist Sport, vergiss deine Turnschuhe nicht! Nicht in jeder Nachricht geht es um Geld. Sortiere jede Nachricht, in der Geld vorkommt: Geld kommt herein oder Geld geht hinaus. Die anderen Nachrichten bleiben im Chat."
+  },
+  {
+   "id": "b2",
+   "reiter": "2 Feste Posten finden",
+   "titel": "Feste Posten finden",
+   "typ": "lesen",
+   "fragen": [],
+   "materialien": [
+    {
+     "kennung": "M2",
+     "kopf": "Feste Ausgaben",
+     "wer": "",
+     "wann": "",
+     "absaetze": [
+      {
+       "eigen": "jeden Monat gleich"
+      }
+     ],
+     "glossar": {}
+    }
+   ],
+   "auftrag": "Das sind Mias Ausgaben: Comicheft im Abo, jeden Monat 6,00 €, das Abo läuft weiter, bis Mia es kündigt · Brezel 1,50 € · Süßigkeiten 2,00 € · Sticker 3,00 €. Was sich Mia kauft, ist jede Woche anders: mal eine Brezel, mal Süßigkeiten, mal Sticker. Sortiere die vier Ausgaben: jeden Monat gleich und schwer zu ändern, oder mal so, mal so. Überlege dann: Gilt auch für das Taschengeld, das Mia bekommt?",
+   "code": "a32f2e4"
+  },
+  {
+   "id": "b3",
+   "reiter": "3 Mias Monat planen",
+   "titel": "Mias Monat planen",
+   "typ": "lesen",
+   "fragen": [],
+   "materialien": [
+    {
+     "kennung": "M3",
+     "kopf": "Mias Monat",
+     "wer": "",
+     "wann": "",
+     "absaetze": [],
+     "glossar": {}
+    }
+   ],
+   "blatt": "Auf Deinem Arbeitsblatt: Aufgabe 3.",
+   "auftrag": "Stufe 1: Mia hat 30 € Taschengeld bekommen, das Abo (6 €) ist bezahlt: Auf ihrem Konto liegen 24 €. Die erste Woche ist schon vorbei und hat 6,50 € gekostet (Brezel, Süßigkeiten, Sticker). Mias Wünsche für die Wochen 2 bis 4: Kinokarte 8,00 € · Zeitschrift 4,00 € · Eis 3,00 € · Sticker 3,00 €. Lege die vier Wünsche hintereinander auf den Zeitstrahl, nach der ersten Woche. Die Wochengrenzen zeigen dir, wo eine Woche endet und die nächste beginnt. Drücke Play: Der Monat läuft ab, und du siehst nach jeder Woche, was auf Mias Konto bleibt. Rutscht das Konto unter 0 €, ändere etwas, bis es im Plus bleibt. Schreibe dann auf dein Blatt, Aufgabe 3, einen Satz.",
+   "code": "7c6f96d3"
+  },
+  {
+   "id": "b4",
+   "reiter": "4 Zwei Abos",
+   "titel": "Zwei Abos",
+   "typ": "lesen",
+   "fragen": [],
+   "materialien": [
+    {
+     "kennung": "M4",
+     "kopf": "Zwei Abos",
+     "wer": "",
+     "wann": "",
+     "absaetze": [],
+     "glossar": {}
+    },
+    {
+     "kennung": "M5",
+     "kopf": "Geldgeschenk",
+     "wer": "",
+     "wann": "",
+     "absaetze": [],
+     "glossar": {}
+    },
+    {
+     "kennung": "M6",
+     "kopf": "Leihen und Zinsen",
+     "wer": "",
+     "wann": "",
+     "absaetze": [],
+     "glossar": {}
+    }
+   ],
+   "blatt": "Auf Deinem Arbeitsblatt: Aufgabe 4, Aufgabe 5 und Aufgabe 6.",
+   "auftrag": "Stufe 2: Mia hat ein zweites Abo für 4 € im Monat. Rechne zuerst auf deinem Blatt, Aufgabe 4, ihr Wochengeld neu aus. Lege dann Mias Monat noch einmal: Die erste Woche (6,50 €) und die Wünsche bleiben, die Wünsche liegen wieder hintereinander auf dem Zeitstrahl. Drücke Play und ändere, bis das Konto im Plus bleibt. Was fällt dir auf? Stufe 3: Mia hat nur das erste Abo (6 €). Am Anfang von Woche 3 bekommt sie von ihrer Oma ein Geldgeschenk von 5 €; auf dem Zeitstrahl liegt es schon dort. Die erste Woche (6,50 €) und die vier Wünsche bleiben. Lege die Wünsche hintereinander auf den Zeitstrahl und drücke Play. Das Konto darf in keiner Woche unter 0 € rutschen, auch nicht vor dem Geschenk. Schreibe dann auf dein Blatt, Aufgabe 5, einen Satz. Stufe 4, nur für dich, wenn du noch Zeit hast: Stell dir vor, Mias Konto wäre in Woche 4 leer. Lena leiht ihr am Anfang von Woche 4 2 €. Mia zahlt im nächsten Monat 2,50 € zurück. Das Mehr von 0,50 € heißt Zinsen. Zinsen zahlt, wer sich Geld leiht. Zinsen bekommt, wer Geld verleiht, oder wer sein Geld auf einem Sparkonto liegen lässt: Dann zahlt die Bank ihm Zinsen. Rechne auf deinem Blatt, Aufgabe 6. Dann lege Mias Monat in der Stufe 1 noch einmal und lass in Woche 4 das Leihen zu: Siehst du, was das Leihen Mia im nächsten Monat kostet?",
+   "code": "7c6f96d3"
+  },
+  {
+   "id": "b5",
+   "reiter": "5 Wochengeld und Antwort ins Heft",
+   "titel": "Wochengeld und Antwort ins Heft",
+   "typ": "lesen",
+   "fragen": [],
+   "materialien": [
+    {
+     "kennung": "M8",
+     "kopf": "Der Hefteintrag",
+     "wer": "",
+     "wann": "",
+     "absaetze": [
+      {
+       "eigen": "fest · veränderlich: fest · veränderlich"
+      },
+      {
+       "eigen": "Einnahmen · Taschengeld · Geldgeschenk: Einnahmen · Taschengeld · Geldgeschenk"
+      },
+      {
+       "eigen": "Ausgaben · Comicheft im Abo · Brezel, Süßigkeiten, Sticker: Ausgaben · Comicheft im Abo · Brezel, Süßigkeiten, Sticker"
+      },
+      {
+       "eigen": "Wochengeld = (Taschengeld − feste Ausgaben) : 4: Wochengeld = (Taschengeld − feste Ausgaben) : 4"
+      },
+      {
+       "eigen": "Wer in einer Woche mehr ausgibt, hat in den anderen Wochen weniger: Wer in einer Woche mehr ausgibt, hat in den anderen Wochen weniger."
+      },
+      {
+       "eigen": "In der Woche bleibt mir, was vom Taschengeld nach den festen Ausgaben übrig ist, geteilt durch vier."
+      }
+     ],
+     "glossar": {}
+    }
+   ],
+   "auftrag": "",
+   "code": "2f40dd97"
+  }
+ ]
+}
