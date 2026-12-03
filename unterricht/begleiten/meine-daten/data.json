@@ -1,0 +1,203 @@
+{
+ "titel": "Meine Daten",
+ "leitfrage": "Was muss ich für den Leistungsnachweis können?",
+ "speicher": "meine-daten-2026",
+ "auftrag": "",
+ "ki_hilfe": false,
+ "reiter": false,
+ "nachweis": "Texte und Bilder: Lehrkraft (nachgebaut, erfunden, keine echten Seiten oder Marken).",
+ "schritte": [
+  {
+   "id": "kapitel",
+   "reiter": "Kapitel",
+   "titel": "Kapitel",
+   "auftrag": "Lies ein Kapitel und beantworte die Fragen dazu auf deinem Blatt. Dann kommt das nächste Kapitel.",
+   "blatt": "Die Fragen stehen auf deinem Blatt.",
+   "fragen": [],
+   "typ": "lesen",
+   "seiten": [
+    {
+     "id": "k1",
+     "name": "1 Deine Konten schützen",
+     "materialien": [
+      {
+       "kopf": "Deine Konten schützen",
+       "absaetze": [
+        {
+         "eigen": "Für jedes Spiel, jede App und die Schule hast du ein Konto mit Name und Passwort."
+        },
+        {
+         "eigen": "Ein sicheres Passwort ist lang, hat Zahlen und Zeichen und enthält keinen Namen und keinen Geburtstag."
+        },
+        {
+         "eigen": "Jedes Konto bekommt ein anderes Passwort. Wird eines geklaut, ist nur dieses Konto in Gefahr, nicht alle."
+        },
+        {
+         "eigen": "Weil sich niemand 20 Passwörter merken kann, gibt es den Passwort-Manager: einen Tresor, der alle Passwörter speichert. Du merkst dir nur ein Hauptpasswort."
+        },
+        {
+         "eigen": "Noch sicherer ist ein Passkey: Du meldest dich ganz ohne Passwort an und entsperrst mit Fingerabdruck, Gesicht oder PIN. Es gibt nichts zu erraten und nichts zu verraten."
+        }
+       ],
+       "glossar": {
+        "Konto": "dein Zugang zu einem Spiel oder einer App, mit Name und Passwort",
+        "Passwort-Manager": "ein Tresor für alle Passwörter, geöffnet mit einem Hauptpasswort",
+        "Passkey": "Anmelden ohne Passwort, mit Fingerabdruck, Gesicht oder PIN"
+       },
+       "plakat": {
+        "bild": "bilder/kapitel1_konto.jpg",
+        "unterschrift": "Eine Anmeldung: mit Passwort oder mit Passkey.",
+        "lage": "rechts"
+       }
+      }
+     ]
+    },
+    {
+     "id": "k2",
+     "name": "2 Was Daten über dich verraten",
+     "materialien": [
+      {
+       "kopf": "Was Daten über dich verraten",
+       "absaetze": [
+        {
+         "eigen": "Dein Handy und deine Apps sammeln ständig Daten: wo du bist (Standort), wonach du suchst (Suche), was du kaufst (Einkauf) und was du in Apps machst."
+        },
+        {
+         "eigen": "Woher ein Eintrag stammt, heißt Datenquelle. Viele Einträge zusammen sind ein Datensatz."
+        },
+        {
+         "eigen": "Oft steht kein Name dabei, nur eine Nummer. Man nennt die Daten dann „anonym“."
+        },
+        {
+         "eigen": "In der Agentur hast du gesehen: Schon wenige solche Daten verraten, wo jemand wohnt, was er macht und wie er heißt. Anonym heißt nicht unerkennbar."
+        },
+        {
+         "eigen": "Daten, bei denen man herausfinden kann, wer gemeint ist, heißen personenbezogen, auch ohne Namen."
+        }
+       ],
+       "glossar": {
+        "Datenquelle": "woher ein Eintrag stammt: Standort, Suche, Einkauf oder App",
+        "Datensatz": "viele gesammelte Einträge zusammen",
+        "anonym": "ohne Namen",
+        "personenbezogen": "Man kann herausfinden, wer gemeint ist."
+       },
+       "plakat": {
+        "bild": "bilder/kapitel2_datensatz.jpg",
+        "unterschrift": "Ein Datensatz: nur eine Nummer, kein Name.",
+        "lage": "breit"
+       }
+      }
+     ]
+    },
+    {
+     "id": "k3",
+     "name": "3 Was man mit Daten anstellt",
+     "materialien": [
+      {
+       "kopf": "Was man mit Daten anstellt",
+       "absaetze": [
+        {
+         "eigen": "Legt man alle Daten über eine Person zusammen, entsteht ein Profil: Alter, Wohnort, Hobbys, Sorgen und Gewohnheiten."
+        },
+        {
+         "eigen": "Jede Firma kennt nur ihren Teil. Zusammen wissen sie fast alles. Darum werden Daten gekauft und verkauft."
+        },
+        {
+         "eigen": "Mit dem Profil baut eine Firma Werbung, die genau diese Person trifft: das richtige Thema, in der richtigen App, zur richtigen Uhrzeit. So hast du die Anzeige für 2580 gebaut."
+        },
+        {
+         "eigen": "Dieselben Daten helfen beiden Seiten: Wer das Profil hat, kann damit für etwas werben oder für das Gegenteil."
+        }
+       ],
+       "glossar": {
+        "Profil": "alle Daten über eine Person zusammen"
+       },
+       "plakat": {
+        "bild": "bilder/kapitel3_kette.jpg",
+        "unterschrift": "Aus Daten wird ein Profil, aus dem Profil eine Anzeige für genau eine Person.",
+        "lage": "breit"
+       }
+      }
+     ]
+    },
+    {
+     "id": "k4",
+     "name": "4 Daten können täuschen",
+     "materialien": [
+      {
+       "kopf": "Daten können täuschen",
+       "absaetze": [
+        {
+         "eigen": "Beim E-Bike-Diebstahl hat die Polizei zuerst einen Unschuldigen verdächtigt, weil sein Handy in der Nähe war."
+        },
+        {
+         "eigen": "Ein Standort zeigt aber nur, wo ein Handy war, nicht, wer es dabei hatte."
+        },
+        {
+         "eigen": "Daten haben Lücken: Wer sein Handy ausschaltet, hinterlässt keine Spur. Der echte Dieb fehlte darum in den Daten."
+        },
+        {
+         "eigen": "Eine verdächtige Spur kann eine harmlose Erklärung haben, zum Beispiel den Weg nach Hause."
+        },
+        {
+         "eigen": "Bevor du einer Datenspur glaubst, prüfst du, ob sie genau und vollständig ist."
+        }
+       ],
+       "glossar": {
+        "Datenspur": "was ein Handy oder eine App über dich speichert",
+        "Lücke in den Daten": "eine Zeit oder ein Ort, wo nichts gespeichert ist"
+       },
+       "plakat": {
+        "bild": "bilder/kapitel4_karte.jpg",
+        "unterschrift": "Die Karte zeigt, wo Handys waren, nicht, wer sie dabei hatte.",
+        "lage": "breit"
+       }
+      }
+     ]
+    },
+    {
+     "id": "k5",
+     "name": "5 Deine Daten vor Fremden schützen",
+     "materialien": [
+      {
+       "kopf": "Deine Daten vor Fremden schützen",
+       "absaetze": [
+        {
+         "eigen": "Fremde wollen an deine Konten und Daten, weil sie etwas wert sind: Spielstand, Guthaben, Chats, Fotos und dein Profil."
+        },
+        {
+         "eigen": "Gratis-Cheats und Spiele von fremden Seiten bringen oft Schadprogramme mit. Darum lädst du Apps nur aus dem offiziellen Store und lässt den Virenschutz an."
+        },
+        {
+         "eigen": "Eine Nachricht mit Gewinn, Zeitdruck und Link will dein Passwort (Phishing). Darum meldest du dich nie über den Link an, sondern öffnest das Spiel selbst."
+        },
+        {
+         "eigen": "Eine App bekommt nur die Rechte, die sie für ihre Aufgabe braucht. Updates schließen Lücken, darum installierst du sie bald."
+        },
+        {
+         "eigen": "In einem offenen WLAN können andere mitlesen. Darum gibst du dort kein Passwort ein. Ein VPN schützt nur die Verbindung und macht dich nicht unsichtbar."
+        },
+        {
+         "eigen": "Keine Maßnahme schützt allein: Machst du nur eins davon, kommen Fremde an anderer Stelle hinein. Erst zusammen schützen sie deine Daten."
+        }
+       ],
+       "glossar": {
+        "Schadprogramm": "ein Programm, das heimlich Schaden anrichtet",
+        "Virenschutz": "ein Programm, das Schadprogramme findet und blockiert",
+        "Phishing": "eine falsche Nachricht, die dein Passwort will",
+        "Update": "eine neue Fassung, die Lücken schließt",
+        "offenes WLAN": "ein WLAN ohne Passwort",
+        "VPN": "ein Programm, das die Verbindung verschlüsselt"
+       },
+       "plakat": {
+        "bild": "bilder/kapitel5_bildschirme.jpg",
+        "unterschrift": "Die vier Bildschirme von den Stationen.",
+        "lage": "breit"
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
