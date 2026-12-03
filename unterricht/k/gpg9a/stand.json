@@ -33,7 +33,7 @@
  "kurs": "gpg9a",
  "seiten": {
   "kursseite": {
-   "kennung": "351dcc083901d54e"
+   "kennung": "bf0a5783cb0d36bb"
   },
   "s00/ue08": {
    "datum": "2026-11-24",
@@ -69,11 +69,11 @@
   },
   "s01/ue11": {
    "datum": "2026-11-19",
-   "kennung": "e89d2c86fd5273cd"
+   "kennung": "8ffd5e83ebdb6d04"
   },
   "s01/ue12-13": {
    "datum": "2026-11-20",
-   "kennung": "33e4e24e6d75283d"
+   "kennung": "eed01f38c50906e7"
   },
   "s01/ue13": {
    "datum": "2026-11-20",
@@ -82,6 +82,10 @@
   "s02/ue01-02": {
    "datum": "2026-11-27",
    "kennung": "639b2da91791c4ba"
+  },
+  "s03/ue01-02": {
+   "datum": "2026-12-04",
+   "kennung": "0fc7c1152b7db995"
   }
  },
  "welt_kurs": "GPG9a"

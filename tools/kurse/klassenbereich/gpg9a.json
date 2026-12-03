@@ -281,6 +281,36 @@
       ],
       "heft_frei_ab": "2026-11-27T11:25:00+01:00",
       "heft_code": "gerolzhofen"
+    },
+    "s03/ue01-02": {
+      "_hinweis": "Die Stasi, Doppelstunde Fr 04.12.2026: Warum fürchtete die SED ihre eigenen Bürger? Vor der Stunde mit Erarbeitung gezeigt (zeigen), nach der Nachbereitung aus zeigen streichen. Heft gesperrt bis Fr 04.12. 11:25 (Ende der 4. Stunde) oder Code „antenne“.",
+      "ordner": "UE01-02_2026-12-04_warum-fuerchtete-die-sed-ihre-eigenen-buerger",
+      "blaetter": [
+        {
+          "datei": "drucken/25x_doppelseitig_AB_Stasi.pdf",
+          "titel": "Arbeitsblatt: Die Stasi",
+          "art": "Arbeitsblatt",
+          "zu": [
+            "begleiten-stasi"
+          ]
+        },
+        {
+          "datei": "drucken/25x_einseitig_AB_Und_heute.pdf",
+          "titel": "Arbeitsblatt: Und heute?",
+          "art": "Arbeitsblatt",
+          "zu": [
+            "begleiten-stasi"
+          ]
+        }
+      ],
+      "folien": "2026-12-04_GPG9a_warum-fuerchtete-die-sed-ihre-eigenen-buerger.pdf",
+      "heft_bild": [
+        {
+          "bild": "bilder/einkleber_4.png"
+        }
+      ],
+      "heft_frei_ab": "2026-12-04T11:25:00+01:00",
+      "heft_code": "antenne"
     }
   },
   "uebung_pool": {
@@ -300,6 +330,7 @@
     ]
   },
   "zeigen": [
-    "s02/ue01-02"
+    "s02/ue01-02",
+    "s03/ue01-02"
   ]
 }

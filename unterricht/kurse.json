@@ -235,7 +235,11 @@
     { "id": "begleiten-stolpersteine", "pfad": "begleiten/stolpersteine/",
       "titel": "Stolpersteine: Stationen",
       "art": "werkzeug", "fach": "gpg", "strang": "geschichte", "jahrgang": 9,
-      "kurse": ["gpg9a"], "thema": "Erinnerungskultur", "datum": "2026-11-27" }
+      "kurse": ["gpg9a"], "thema": "Erinnerungskultur", "datum": "2026-11-27" },
+    { "id": "begleiten-stasi", "pfad": "begleiten/stasi/",
+      "titel": "Die Stasi: Stationen",
+      "art": "werkzeug", "fach": "gpg", "strang": "geschichte", "jahrgang": 9,
+      "kurse": ["gpg9a"], "thema": "Der Weg zur Einheit", "datum": "2026-12-04" }
   ],
   "hubs": ["ordnen/"]
 }

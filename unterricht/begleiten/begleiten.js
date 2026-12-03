@@ -22,6 +22,9 @@
  *              als Rahmen vor dem Text; darunter ein Knopf, der sie groß öffnet)
  *              "video": { "src", "start", "ende", "untertitel", "unterschrift" } | fehlt,
  *              "audio": { "src", "start", "ende", "bild", "unterschrift" } | fehlt (Podcast: bild = Cover), "ki_prompt", "nachweis" }
+ * MATERIAL.davor (seit 1.11 / 2026-12-03): ein Absatz vor Video, Einbettung oder Audio: wer spricht, wann, warum wir es jetzt hören.
+ *   MATERIAL.link: { "href", "text", "hinweis" } großer Knopf (Clip, der sich nicht einbetten lässt, an seiner Startstelle).
+ *   MATERIAL.woerter: [ [ "Wort", "Erklärung" ] ] unter dem Material, immer sichtbar (Glossar zum Clip).
  * Freischalten (seit 2026-10-29): Jeder Schritt ab dem zweiten trägt "code" (Hash des Codeworts, das die Lehrkraft auf der
  * Folie zeigt); spätere Schritte sind unsichtbar, die Reiter heißen nur „Schritt n“. Die Auflösung beim Sortieren hat
  * ebenso einen Code. Hash: djb2 über das kleingeschriebene Wort, hexadezimal (gleich im Erzeuger der Stunde).
@@ -265,10 +268,15 @@
     kopf.appendChild(el('h3', null, m.kopf));
     art.appendChild(kopf);
     if (m.wer || m.wann) art.appendChild(el('p', 'b-wer m-leise', [m.wer, m.wann].filter(Boolean).join(' · ')));
+    if (m.davor) art.appendChild(el('p', 'b-davor', m.davor));   /* seit 1.11 / 2026-12-03: Rahmung vor einem Clip (wer, wann, warum jetzt) */
     var glossar = m.glossar || {};
     if (m.video) art.appendChild(videoBauen(m.video));
     if (m.audio) art.appendChild(audioBauen(m.audio));
     if (m.einbettung) art.appendChild(einbettungBauen(m.einbettung));
+    if (m.link) {   /* seit 1.11 (2026-12-03): Clip, der sich nicht einbetten lässt, öffnet an seiner Startstelle; m.link = { href, text, hinweis } */
+      var lz = el('p', 'b-link'); var la = el('a', 'm-knopf voll', m.link.text); la.href = m.link.href; la.target = '_blank'; la.rel = 'noopener';
+      lz.appendChild(la); if (m.link.hinweis) lz.appendChild(el('strong', 'b-link-hinweis', m.link.hinweis)); art.appendChild(lz);
+    }
     if (m.sitze) art.appendChild(sitzeBauen(m.sitze));
     if (m.plakat && (m.plakat.oben || m.plakat.lage)) art.appendChild(plakatBauen(m.plakat));
     var wortlaut = el('div', 'b-text');
@@ -292,6 +300,11 @@
       art.appendChild(wortlaut);
     }
     if (m.plakat && !m.plakat.oben && !m.plakat.lage) art.appendChild(plakatBauen(m.plakat));
+    if (m.woerter && m.woerter.length) {
+      var dl = el('dl', 'b-woerter');
+      m.woerter.forEach(function (w) { dl.appendChild(el('dt', null, w[0])); dl.appendChild(el('dd', null, w[1])); });
+      art.appendChild(dl);
+    }
     if (D.ki_hilfe && m.ki_prompt) art.appendChild(kiKnopf(m));
     if (m.nachweis) art.appendChild(el('p', 'b-nachweis m-leise', m.nachweis));
     return art;
