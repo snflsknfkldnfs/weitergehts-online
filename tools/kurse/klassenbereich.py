@@ -850,6 +850,13 @@ def bauen(kurs: str, bericht: dict | None = None) -> int:
     REGELN, QUIZ_REGELN = (x.replace("9th grade", _JG[0] + "th grade") for x in (_REGELN0, _QUIZ0))
     fach = daten["faecher"][k["fach"]]
     materialien = {m["id"]: m for m in daten["materialien"] if kurs in m.get("kurse", []) and m.get("id")}
+    # Unterseiten (`teile`, Inf6b Datenspuren-Fälle) gehören je zu ihrer eigenen Stunde: als eigene Werkzeuge mit Datum und
+    # Titel des Teils; die Sammelseite selbst erscheint in keiner Stunde, wenn sie Teile hat (03.12.2026; nur inf6b hat Teile)
+    for mid, m in list(materialien.items()):
+        for n, t in enumerate(m.get("teile", [])):
+            materialien[f"{mid}--{n}"] = {**{x: y for x, y in m.items() if x != "teile"}, "id": f"{mid}--{n}", **t}
+        if m.get("teile"):
+            materialien[mid] = {**m, "stunde": "-"}
     reihe, jahrplan = struktur(kurs, auswahl, daten, welt)
     geschrieben: set[Path] = set()
     seiten: dict[str, dict] = {}   # für stand.json: Seite → {datum, kennung}
@@ -1017,7 +1024,10 @@ def bauen(kurs: str, bericht: dict | None = None) -> int:
         out.append(f'<div class="seq-block" data-seq="{s["id"]}"{"" if sichtbar else " hidden"}>'
                    f'<p class="leitfrage"><b>{e(s["titel"])}</b>' + (f' · {e(s["frage"])}' if s.get("frage") else "") + "</p>"
                    + stunden_leiste(s["stunden"], hier, None, f"{s['id']}/", True) + "</div>")
-    out.append('<p class="leise tipp">Tipp auf eine Stunde: Dort findest du deinen Hefteintrag, die Blätter und die Folien.</p>')
+    # Kurs ohne Hefteinträge auf der Website (Inf6b, Lehrkraft 19.11.2026: alle Stunden `ohne_heft`): der Tipp verspricht kein Heft
+    ohne_heft = bool(auswahl.get("stunden")) and all(v.get("ohne_heft") for v in auswahl["stunden"].values())
+    out.append('<p class="leise tipp">Tipp auf eine Stunde: Dort findest du '
+               + ('die Werkzeuge, die Blätter und die Folien.' if ohne_heft else 'deinen Hefteintrag, die Blätter und die Folien.') + '</p>')
     schreiben("", f"{k['titel']} · Unser Jahr", "../../../", "./", "\n".join(out))
     bericht["kursseite"] = {"titel": "Kursseite (Jahr und Stundenleiste)"}
     stand_schreiben(ziel, kurs, welt, auswahl, seiten)

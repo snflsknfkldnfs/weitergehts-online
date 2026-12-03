@@ -1,0 +1,49 @@
+{
+ "_comment": "Erzeugt von tools/kurse/klassenbereich.py, nicht von Hand. Nur Kennungen, kein Inhalt; nicht veröffentlicht.",
+ "ausgespart": {
+  "daten": [],
+  "ordner": [
+   "S00_einstieg",
+   "S01_sicher-im-schulnetz"
+  ]
+ },
+ "kurs": "inf6b",
+ "seiten": {
+  "kursseite": {
+   "kennung": "b3da068adc445c8e"
+  },
+  "s02/ue01": {
+   "datum": "2026-10-09",
+   "kennung": "9146dedcefc3d1d5"
+  },
+  "s02/ue02": {
+   "datum": "2026-10-16",
+   "kennung": "126d6961d05ab8a7"
+  },
+  "s02/ue03": {
+   "datum": "2026-10-23",
+   "kennung": "00c1efebb8644130"
+  },
+  "s02/ue04": {
+   "datum": "2026-10-30",
+   "kennung": "1bfb1c13691157cd"
+  },
+  "s02/ue05": {
+   "datum": "2026-11-13",
+   "kennung": "0a86fc1bfc2d06fd"
+  },
+  "s02/ue06": {
+   "datum": "2026-11-20",
+   "kennung": "fb7b45498b7cabaa"
+  },
+  "s02/ue07": {
+   "datum": "2026-11-27",
+   "kennung": "eaa83c3d930ec315"
+  },
+  "s02/ue08": {
+   "datum": "2026-12-04",
+   "kennung": "37c8d5d074faec6f"
+  }
+ },
+ "welt_kurs": "Inf6b"
+}
