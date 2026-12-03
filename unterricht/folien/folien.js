@@ -18,7 +18,9 @@
  *                 "link"?: { "text", "url" },
  *                 "ziel"?: "Fertig: …",
  *                 "merke"?: "Satz",
- *                 "notiz"?: "Moderation für die Lehrkraft" } ] }
+ *                 "notiz"?: "Moderation für die Lehrkraft",
+ *                 "folie"?: { "src", "alt" } (seit 1.2 / 2026-12-03: die ganze Folie als Bild aus dem PDF des Decks,
+ *                            eine Quelle mit der Präsentation; Link und Notiz darunter) } ] }
  */
 (function () {
   'use strict';
@@ -49,6 +51,13 @@
     var f = daten.folien[nr];
     while (buehne.firstChild) buehne.removeChild(buehne.firstChild);
     var blatt = el('section', 'f-folie m-blatt');
+    if (f.folie) {                      // ganze Folie als Bild (Deck-PDF), füllt die Bühne
+      blatt.className += ' f-ganz';
+      var fb = el('img', 'f-folienbild');
+      fb.src = f.folie.src;
+      fb.alt = f.folie.alt || '';
+      blatt.appendChild(fb);
+    }
     if (f.kopf) blatt.appendChild(el('p', 'f-kopf', f.kopf));
     if (f.titel) blatt.appendChild(el('h1', 'f-titel', f.titel));
     if (f.zeitung) {

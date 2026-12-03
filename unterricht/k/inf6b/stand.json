@@ -10,39 +10,39 @@
  "kurs": "inf6b",
  "seiten": {
   "kursseite": {
-   "kennung": "b3da068adc445c8e"
+   "kennung": "ef3fc0c507381507"
   },
   "s02/ue01": {
    "datum": "2026-10-09",
-   "kennung": "9146dedcefc3d1d5"
+   "kennung": "c123ac1538f228e9"
   },
   "s02/ue02": {
    "datum": "2026-10-16",
-   "kennung": "126d6961d05ab8a7"
+   "kennung": "5e9bc70045a283e6"
   },
   "s02/ue03": {
    "datum": "2026-10-23",
-   "kennung": "00c1efebb8644130"
+   "kennung": "38b9b46f198ba5c4"
   },
   "s02/ue04": {
    "datum": "2026-10-30",
-   "kennung": "1bfb1c13691157cd"
+   "kennung": "39b798f95f97c36d"
   },
   "s02/ue05": {
    "datum": "2026-11-13",
-   "kennung": "0a86fc1bfc2d06fd"
+   "kennung": "332bafad4602f283"
   },
   "s02/ue06": {
    "datum": "2026-11-20",
-   "kennung": "fb7b45498b7cabaa"
+   "kennung": "59db92223e9762fb"
   },
   "s02/ue07": {
    "datum": "2026-11-27",
-   "kennung": "eaa83c3d930ec315"
+   "kennung": "bfc8bc3425a29323"
   },
   "s02/ue08": {
    "datum": "2026-12-04",
-   "kennung": "37c8d5d074faec6f"
+   "kennung": "3de6abd271032231"
   }
  },
  "welt_kurs": "Inf6b"
